@@ -1,0 +1,20 @@
+# Godot 4+
+.godot/
+*.translation
+
+# Build outputs
+build/
+export/
+*.apk
+*.aab
+*.idsig
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

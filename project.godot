@@ -1,0 +1,41 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="Alphabet Flashcards"
+config/description="A calm, 100% offline Montessori-inspired Alphabet Flashcards app for toddlers ages 2-4 (Toybox Storybook Arcade)."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[autoload]
+
+AppSettings="*res://scripts/app_settings.gd"
+StorybookChrome="*res://scripts/storybook_chrome.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation="sensor_landscape"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.952941, 0.901961, 0.827451, 1)
